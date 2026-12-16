@@ -15,7 +15,7 @@ In de Discovery-fase werd het probleem onderzocht met interviews (N=2), deskrese
 De slimme deurclip is een afneembare indicator die zonder gereedschap of schade aan een binnendeur wordt bevestigd. Ze richt zich op thuiswerkers die hun woning delen met anderen, met kinderen vanaf 7 jaar. De gebruiker stelt een 'niet storen'-status in samen met een eindtijd of countdown, zodat huisgenoten weten wanneer storen weer kan. In de poll koos 82% voor een afneembare uitvoering, en ook drie van de vier geïnterviewden verkozen voor thuis een verwijderbare indicator. In Wave 2 kreeg een klem op de zijkant van de deur de voorkeur van drie van de vier respondenten, omdat die stabieler hangt dan een hanger aan de klink, op voorwaarde dat hij de deur niet beschadigt. Instellen en bijsturen kan op de deurclip zelf of via een app, zonder apart docking station, en een knop op de deurclip speelt een vooraf ingesproken spraakbericht af voor huisgenoten.
 
 <p align="center">
-  <img src="img/render-heroshot.png" alt="Render van de slimme deurclip met zijklem op een binnendeur" width="100%">
+  <img src="img/render-heroshot.png" alt="Render van de slimme deurclip met zijklem op een binnendeur" width="80%">
 </p>
 
 ## Inhoudstafel
