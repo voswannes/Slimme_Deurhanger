@@ -111,11 +111,11 @@ R1, R2 en R3 vinden een docking station overbodig: een app volstaat, en opladen 
 **Proof of Concept.** De renders bundelen de gekozen bevestiging, interface en vormgeving.
 
 <p align="center">
-  <img src="../img/render-deurclip-groen.png" alt="Render van de slimme deurclip, status groen" width="100%">
+  <img src="../img/render-deurclip-groen.png" alt="Render van de slimme deurclip, status groen" width="50%">
 </p>
 
 <p align="center">
-  <img src="../img/render-deurclip-rood.png" alt="Render van de slimme deurclip, status rood" width="100%">
+  <img src="../img/render-deurclip-rood.png" alt="Render van de slimme deurclip, status rood" width="50%">
 </p>
 
 ## Bronnen
