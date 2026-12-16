@@ -1,26 +1,22 @@
-# Zablurb
-*Omschrijving van je concept in 1 zin. Bijvoorbeeld: Zablurb (naam van je product), een slimme stofzuiger die eenzaamheid tegengaat bij alleenstaande senioren. Dit is de 'value promise', die in 1 sterke zin zegt wat je product doet, duidelijk voor iemand die je project nog niet kende. Voeg deze zelfde omschrijving ook toe aan Github (rechtsboven bij 'about' op het tandwiel klikken).*
-
+# Slimme deurclip
+*De slimme deurclip: een afneembare 'niet storen'-indicator die huisgenoten in één oogopslag toont of storen kan en wanneer iemand weer beschikbaar is.*
 
 > 🛠️ Built by `Aaron Crepeele` & `Wannes Vos`  
->🔥 Supervised by prof. dr. Bas Baccarne, Yannick Christiaens & Wouter Devriese    
->🌱 Grown at Ghent University, Belgium 🏛️ Industrial Design Engineering   
+>🔥 Supervised by prof. dr. Bas Baccarne, Yannick Christiaens & Wouter Devriese  
+>🌱 Grown at Ghent University, Belgium 🏛️ Industrial Design Engineering  
 >👥 [Overview of all projects](https://github.com/basbaccarne/human-centered-design)
 
-
 ## Samenvatting
-Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
-(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
 
-- Wat is het probleem? (cfr. 'wie heeft welk probleem?').
-- Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
-- Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
-- Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
+Thuiswerkers en studenten in een gedeelde woning worden vaak onderbroken door huisgenoten, vooral door kinderen. In een Vlaamse bevraging (N=2.912) werd 82% regelmatig onderbroken en had 64% moeite om zich te concentreren met kinderen thuis (Timmers et al., 2020). Bestaande oplossingen, zoals een deurhanger of een bezet-lampje, tonen niet wanneer storen weer kan.
+
+In de Discovery-fase werd het probleem onderzocht met interviews (N=2), deskresearch (4 bronnen), een benchmark van 12 producten, een opportunity map en een persona. In de Definition-fase werd het concept in twee testwaves onderbouwd. Wave 1 combineerde een poll (N=121) met interviews met twee prototypes (N=4) en onderzocht of de indicator vast of afneembaar moet zijn. Wave 2 vergeleek twee afneembare bevestigingsconcepten in langere interviews met hands-on taken (N=4), waarin ook twee ontwerpkeuzes werden voorgelegd.
+
+De slimme deurclip is een afneembare indicator die zonder gereedschap of schade aan een binnendeur wordt bevestigd. Ze richt zich op thuiswerkers die hun woning delen met anderen, met kinderen vanaf 7 jaar. De gebruiker stelt een 'niet storen'-status in samen met een eindtijd of countdown, zodat huisgenoten weten wanneer storen weer kan. In de poll koos 82% voor een afneembare uitvoering, en ook drie van de vier geïnterviewden verkozen voor thuis een verwijderbare indicator. In Wave 2 kreeg een klem op de zijkant van de deur de voorkeur van drie van de vier respondenten, omdat die stabieler hangt dan een hanger aan de klink, op voorwaarde dat hij de deur niet beschadigt. Instellen en bijsturen kan op de deurclip zelf of via een app, zonder apart docking station, en een knop op de deurclip speelt een vooraf ingesproken spraakbericht af voor huisgenoten.
+
 <p align="center">
-  <img src="img/hero_example.png" width="100%">
+  <img src="img/render-heroshot.png" alt="Render van de slimme deurclip met zijklem op een binnendeur" width="100%">
 </p>
-
-Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
 
 ## Inhoudstafel
 
@@ -34,6 +30,8 @@ Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als 
 8. [Kritische reflectie](./docs/reflectie.md)
 9. [Noot inzake het gebruik van AI](./docs/ai.md)
 10. [Bijlagen](./docs/bijlagen.md)
-11. [Licentie](/docs/licentie.md)
+11. [Licentie](./docs/licentie.md)
 
- [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
+## Bronnen
+
+- Timmers, M., Van Puyenbroeck, J., & Emmery, K. (2020). *Thuiswerken 'nieuwe stijl'. Hoe verandert de coronatijd onze kijk op thuiswerk?* [Bijlage bij het persbericht van 14 mei 2020]. Kenniscentrum Gezinswetenschappen, Odisee. https://lirias.kuleuven.be/retrieve/580859

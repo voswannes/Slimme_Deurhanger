@@ -1,8 +1,7 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Noot inzake het gebruik van AI
-Licht in detail toe hoe je AI gebruikte in dit project, inclusief welke tools (gebruik links om naar de tools te verwijzen) en voor welke deelaspecten.
-Licht ook toe wat de rol van de ontwerper was in relatie tot de gebruikte tools.
-Integreer een kritische reflectie in deze toelichting.
 
-[← Kritische Reflectie](reflectie.md) · [Bijlagen →](bijlagen.md) 
+Binnen het ontwerpproces werd gebruikgemaakt van artificiële intelligentie ter ondersteuning van de visuele en schriftelijke uitwerking van het project. AI werd ingezet voor het verfijnen van eigen schetsen, het genereren van renders, het verbeteren van tekstuele formuleringen en het structureren van tabellen en schema’s voor verwerking in Visual Studio Code. Het creatieve en inhoudelijke proces bleef volledig in handen van het projectteam. De conceptontwikkeling, ontwerpkeuzes, analyses en besluitvorming werden zelfstandig uitgevoerd, zonder deze taken aan AI over te laten.
+
+[← Kritische Reflectie](reflectie.md) · [Bijlagen →](bijlagen.md)
