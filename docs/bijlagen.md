@@ -25,5 +25,6 @@ Protocollen en rapporten staan als pdf in de map [reports and protocols](../repo
   * [Rapport](../reports%20and%20protocols/Rapport_Definition_SlimmeDeurclip.pdf)
 
 * Informed consent: informatiebrief en toestemmingsformulier (OneDrive, enkel voor docenten)
+  * [Link OneDrive Folder](https://1drv.ms/f/c/7ef11d75293cc94a/IgCkSTCa8WL9T4Wm5HCQF6CVAbISuC1fTUXJymDNSMchyak)
 
 [← Noot inzake het gebruik van AI](ai.md) · [Licentie →](licentie.md)
