@@ -53,7 +53,7 @@ Het storyboard toont een werkdag van Ann zonder product. Haar zoon en haar partn
 </p>
 
 <p align="center">
-  <img src="../img/persona-ann.jpg" alt="Persona Ann" width="100%">
+  <img src="../img/Persona_Ann_Discovery.jpg" alt="Persona Ann" width="100%">
 </p>
 
 ### 3.3.4 Opportunity map
@@ -61,7 +61,7 @@ Het storyboard toont een werkdag van Ann zonder product. Haar zoon en haar partn
 Zeven problemen uit de interviews en de deskresearch kregen een score van 1 tot 5 op impact en op haalbaarheid als phygital product.
 
 <p align="center">
-  <img src="../img/opportunity-map.png" alt="Opportunity map: zeven problemen gescoord op impact en haalbaarheid" width="100%">
+  <img src="../img/Opportunity_Map.png" alt="Opportunity map: zeven problemen gescoord op impact en haalbaarheid" width="100%">
 </p>
 
 O1 scoort het hoogst. Het kwam bij beide respondenten terug, speelt volgens de literatuur bij een grote groep, en thuis bestaat nog geen signaal zoals de Teams-status. Voor O2 bestaan al statuslampen, O4 vraagt om software. O3 sluit aan bij O1: wie toont tot wanneer niet gestoord mag worden, maakt ook duidelijk wanneer de werkdag gedaan is. Daarom werd O1 verder uitgewerkt.
