@@ -8,13 +8,6 @@ Het project volgt in het eerste semester twee fasen: Discovery (het probleem beg
   <img src="../img/tijdlijn.jpg" alt="Tijdlijn van het project: double diamond met Discovery, Definition (Wave 1 en Wave 2) en Develop" width="100%">
 </p>
 
-| Periode | Fase | Doelstelling | Activiteiten (N) |
-| --- | --- | --- | --- |
-| 21 sep t.e.m. 31 okt 2026 | Discovery | Het probleem en de gebruiker begrijpen | Interviews (N=2), deskresearch (4 bronnen), benchmark (12 producten), opportunity map, persona |
-| 7 nov t.e.m. 21 nov 2026 | Definition: Wave 1 | Bepalen of de indicator vast of afneembaar moet zijn | Poll (N=121), interviews met twee prototypes (N=4) |
-| *28 nov t.e.m. 1 dec 2026* | Definition: Wave 2 | Het beste afneembare bevestigingsconcept kiezen | Interviews met hands-on taken (N=4) |
-| *1 dec t.e.m. 11 dec 2026* | Definition: Proof of Concept | Bevestiging, interface en vormgeving samenbrengen | Render, design requirements, bill of materials |
-
 **Discovery**
 
 De Discoveryfase heeft als doel om binnen de context van de challenge *Rethink the Desk* onderzoek te doen naar de noden, behoeften en frustraties van mensen die thuis en/of op kantoor aan een computer werken (divergentie). Op basis van de verworven inzichten wordt een specifieker probleem geïdentificeerd waarvoor een productconcept wordt ontwikkeld (convergentie).
