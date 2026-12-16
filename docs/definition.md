@@ -64,12 +64,12 @@ Een ruime meerderheid verkiest een afneembare indicator: 98 van de 120 (82%).
 | Bevestiging | Afneembaar | 98 (82%) |
 |  | Vast | 17 (14%) |
 |  | Geen voorkeur | 5 (4%) |
-| Tijdsweergave | Eindtijd | 56 (48%) |
-|  | Countdown | 31 (27%) |
-|  | Geen voorkeur | 29 (25%) |
+| Tijdsweergave | Eindtijd | 56 (50%) |
+|  | Countdown | 31 (28%) |
+|  | Geen voorkeur | 24 (22%) |
 |  | Niet ingevuld | 10 |
 
-De cijfers komen niet uit op 121, dat komt doordat niet iedereen elke vraag heeft ingevuld. De steekproef is oud (84 van de 121 zijn 45 of ouder), en 'afneembaar' werd voorgesteld als aan de klink. Redenen en suggesties: zie het Wave 1-rapport. Een korte bevraging bij 19 studenten (rapport, 2.6) toont dat 14 van de 16 gekende deuren een gewone klink hebben, en dat 4 van de 13 thuiswerkende ouders een gedeelde werkplek hebben (living, keukentafel).
+Percentages zijn berekend op wie de vraag beantwoordde: bij de bevestiging liet één respondent de vraag open, bij de tijdsweergave tien. De steekproef is oud (84 van de 121 zijn 45 of ouder), en 'afneembaar' werd voorgesteld als aan de klink. Redenen en suggesties: zie het Wave 1-rapport. Een korte bevraging bij 19 studenten (rapport, 2.6) toont dat 14 van de 16 gekende deuren een gewone klink hebben, en dat 4 van de 13 thuiswerkende ouders een gedeelde werkplek hebben (living, keukentafel).
 
 ### 4.3.2 Wave 1: interviews (N=4)
 
